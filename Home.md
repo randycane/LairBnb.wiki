@@ -1,6 +1,6 @@
-``Welcome to the LairBnb wiki!
+Welcome to the LairBnb wiki!
 
-A clone of airbnb.
+A clone of airbnb that is even better than the original. It is utilizing react, redux, express, sequelize in order to make the magic happen. 
 
 Features List: Spots, Reviews
 
