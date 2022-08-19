@@ -1,4 +1,4 @@
-Welcome to the LairBnb wiki!
+``Welcome to the LairBnb wiki!
 
 A clone of airbnb.
 
@@ -6,27 +6,27 @@ Features List: Spots, Reviews
 
 
 Redux state shape: 
-store = {
-    session: {},
-    spots: {
-        spotId: {
-            spotData,
-            reviews:{
-                reviewId: {
-                        reviewData,
-                        user: {userData for who reviewed}
-                    }
-            },
-            images: {normalizedImageData}
-        },
-        optionalOrderedList: []
-    }
-    bookings: {
-        bookingId: {
-            bookingData,
-            user: {userData of user that booked}.
-            spot: {spotData for the booking}
-        },
-        optionalOrderedList: []
-    }
-}
+`store = {`
+    `session: {},`
+    `spots: {`
+        `spotId: {`
+            `spotData,`
+            `reviews:{`
+                `reviewId: {`
+                        `reviewData,`
+                        `user: {userData for who reviewed}`
+                    `}`
+            `},`
+            `images: {normalizedImageData}`
+        `},`
+        `optionalOrderedList: []`
+    `}`
+    `bookings: {`
+        `bookingId: {`
+            `bookingData,`
+            `user: {userData of user that booked}.`
+            `spot: {spotData for the booking}`
+        `},`
+        `optionalOrderedList: []`
+    `}`
+`}`
