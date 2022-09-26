@@ -1,0 +1,1 @@
+![Schema diagram](https://user-images.githubusercontent.com/92779080/185714586-caac8ec6-9516-4507-8f7b-1609f4a097a4.png)
